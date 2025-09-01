@@ -1,0 +1,200 @@
+.next-button,.prev-button{
+    cursor: pointer;
+    color:  black;
+    background-color:  rgb(170, 0, 204);
+    border: none;
+    padding: 16px 12px;
+    font-size: 17px;
+    font-family: "Pacifico";
+    border-radius: 8px;
+    transition-duration: 0.4s;
+}
+.carousel-container{
+    text-align: center;
+}
+.next-button:hover{
+    background-color:black;
+    color: rgb(170, 0, 204);
+}
+.prev-button:hover{
+    background-color:black;
+    color:  rgb(170, 0, 204);
+}
+.carousel-container{
+    text-align: center;
+}
+.pacifico-regular {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal; 
+}
+body{
+    background-image: url("/img/Fundo2.png");
+}
+.roxoimg,.douimg2{
+    border: 10px solid;
+    border-color: white;
+    border-radius: 30px;
+    transition-duration: 0.7s;
+    width: 1000px;
+    height: 590px;
+  }
+  .roxoimg:hover{
+    box-shadow: 0 0 30px 10px blueviolet;
+    border-color: blueviolet;
+    width: 1200px;
+    height: 660px;
+  }
+  .douimg2:hover{
+    border: 10px solid transparent;
+    border-radius: 30px;
+    background: 
+      linear-gradient(to right, white, white), 
+      linear-gradient(to right, rgb(128, 12, 89) , rgb(10, 75, 24)); 
+    background-clip: padding-box, border-box;
+    background-origin: padding-box, border-box;
+    width: 1200px;
+    height: 660px;
+  }
+
+.navbar {
+    overflow: hidden;
+    background-color: rgb(0, 0, 0);
+    opacity: 0.2;
+    transition-duration: 0.3s;
+    border-radius: 8px;
+}
+.navbar a {
+    float: left;
+    font-size: 16px;
+    color: rgb(170, 0, 204);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-family: "pacifico";
+}
+.subnav {
+    float: left;
+    overflow: hidden;
+
+}
+.subnav .subnavbtn {
+    font-size: 16px;
+    border: none;
+    outline: none;
+    color: rgb(170, 0, 204);
+    padding: 14px 16px;
+    background-color: inherit;
+    font-family: "pacifico";
+    margin: 0;
+    cursor: pointer;
+    
+  }
+.navbar a:hover, .subnav:hover .subnavbtn {
+    background-color:rgb(170, 0, 204);
+    color: black;
+}
+.subnav-content {
+    display: none;
+    position: absolute;
+    left: 0;
+    background-color: rgb(170, 0, 204);
+    width: 100%;
+    z-index: 1;
+    border-radius: 8px;
+}
+.subnav-content a {
+    float: left;
+    color: black;
+    text-decoration: none;
+    font-family: "pacifico";
+}
+.subnav-content a:hover {
+    background-color: rgb(61, 0, 73);
+    color: black;
+    border-radius: 8px;
+}
+.subnav:hover .subnav-content {
+    display: block;
+}
+.navbar:hover{
+    opacity: 1.0;
+}
+.container{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+  }
+  
+  .glitch-text{
+    position: relative;
+    text-shadow: 0.05em 0 0 #00fffc, -0.03em -0.04em 0 #fc00ff,
+    0.025em 0.04em 0 #fffc00;
+    animation: glitch 725ms infinite;
+  }
+  
+  .glitch-text span{
+    position: absolute;
+    top: 0;
+    left:0;
+  }
+  
+  .glitch-text span1{
+    animation: glitch 500ms infinite;
+    clip-path: polygon(0 0, 100% 0, 100% 35%, 0 35%);
+    transform: translate(-0.04em, -0.03em);
+    opacity: 0.75;
+  }
+  
+  .glitch-text span2{
+    animation: glitch 500ms infinite;
+    clip-path: polygon(0 0, 100% 0, 100% 35%, 0 35%);
+    transform: translate(-0.04em, -0.03em);
+    opacity: 0.75;
+  }
+  
+  @keyframes glitch {
+    0%{
+        text-shadow: 0.05em 0 0 #ff4000, -0.03em -0.04em #fc00ff,
+        0.025em 0.04em 0 #fffc00
+    }
+    15%{
+        text-shadow: 0.05em 0 0 #00fffc, -0.03em -0.04em #fc00ff,
+        0.025em 0.04em 0 #fffc00
+    }
+    16%{
+        text-shadow: 0.05em 0 0 #ff4000, -0.03em -0.04em #fc00ff,
+        0.025em 0.04em 0 #fffc00
+    }
+    49%{
+        text-shadow: 0.05em 0 0 #00fffc, -0.03em -0.04em #fc00ff,
+        0.025em 0.04em 0 #fffc00
+    }
+    50%{
+        text-shadow: 0.05em 0 0 #00fffc, -0.03em -0.04em #fc00ff,
+        0.025em 0.04em 0 #fffc00
+    }
+    99%{
+        text-shadow: 0.05em 0 0 #ff4000, -0.03em -0.04em #fc00ff,
+        0.025em 0.04em 0 #fffc00
+    }
+    100%{
+        text-shadow: 0.05em 0 0 #00fffc, -0.03em -0.04em #fc00ff,
+        0.025em 0.04em 0 #fffc00
+    }
+  }
+  
+  .circle {
+    height: 16px;
+    width: 16px;
+    border-radius: 24px;
+    background-color: black;
+    position: fixed; 
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 99999999; /* so that it stays on top of all other elements */
+  }
+  
+  

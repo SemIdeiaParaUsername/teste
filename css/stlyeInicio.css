@@ -1,0 +1,157 @@
+body{
+    background-image: linear-gradient(#ffddf1,#ff7fbd,#ff008c);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+p{
+    text-align: center;
+    font-size: 150px;
+    font-family: "tangerine";
+}
+
+#Div1{
+    text-align: center;
+    border: 2px solid white;
+    border-radius: 50px;
+    transition-duration: 0.4s;
+    height: 35px;
+    width: 145px;
+    font-size: 30px;
+}
+
+#Div2{
+    text-align: center;
+    border: 2px solid white;
+    border-radius: 50px;
+    transition-duration: 0.4s;
+    height: 35px;
+    width: 185px;
+    font-size: 30px;
+}
+
+#Div3{
+    text-align: center;
+    border: 2px solid white;
+    border-radius: 50px;
+    transition-duration: 0.4s;
+    height: 35px;
+    width: 250px;
+    font-size: 30px;
+}
+
+#Div4{
+    text-align: center;
+    border: 2px solid white;
+    border-radius: 50px;
+    transition-duration: 0.4s;
+    height: 35px;
+    width: 170px;
+    font-size: 30px;
+}
+
+#Div5{
+    text-align: center;
+    border: 2px solid white;
+    border-radius: 50px;
+    transition-duration: 0.4s;
+    height: 35px;
+    width: 150px;
+    font-size: 30px;
+}
+
+#Div1:hover{
+    text-align: center;
+    border: 2px solid rgb(255, 212, 228);
+    border-radius: 50px;
+    background-color: rgba(255, 182, 214, 0.475);
+    height: 40px;
+    width: 170px;
+    font-size: 35px;
+    box-shadow: 0px 0px 10px 5px rgb(255, 168, 202);
+}
+
+#Div2:hover{
+    text-align: center;
+    border: 2px solid rgb(255, 212, 228);
+    border-radius: 50px;
+    background-color: rgba(255, 182, 214, 0.475);
+    height: 40px;
+    width: 230px;
+    font-size: 35px;
+    box-shadow: 0px 0px 10px 5px rgb(255, 168, 202);
+}
+
+#Div3:hover{
+    text-align: center;
+    border: 2px solid rgb(255, 212, 228);
+    border-radius: 50px;
+    background-color: rgba(255, 182, 214, 0.475);
+    height: 40px;
+    width: 290px;
+    font-size: 35px;
+    box-shadow: 0px 0px 10px 5px rgb(255, 168, 202);
+}
+
+#Div4:hover{
+    text-align: center;
+    border: 2px solid rgb(255, 212, 228);
+    border-radius: 50px;
+    background-color: rgba(255, 182, 214, 0.475);
+    height: 40px;
+    width: 200px;
+    font-size: 35px;
+    box-shadow: 0px 0px 10px 5px rgb(255, 168, 202);
+}
+
+#Div5:hover{
+    text-align: center;
+    border: 2px solid rgb(255, 212, 228);
+    border-radius: 50px;
+    background-color: rgba(255, 182, 214, 0.475);
+    height: 40px;
+    width: 190px;
+    font-size: 35px;
+    box-shadow: 0px 0px 10px 5px rgb(255, 168, 202);
+}
+
+.container{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding: 0 6px;
+    column-gap: 10px;
+}
+
+
+
+a:link{
+    text-decoration: none;
+    color: white;
+}
+a:visited{
+    color: white;
+}
+
+.tangerine-regular {
+    font-family: "Tangerine", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  .tangerine-bold {
+    font-family: "Tangerine", cursive;
+    font-weight: 700;
+    font-style: normal;
+  }
+
+.circle {
+    height: 16px;
+    width: 16px;
+    border-radius: 24px;
+    background-color: black;
+    position: fixed; 
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 99999999; /* so that it stays on top of all other elements */
+} 
